@@ -1,0 +1,6 @@
+{
+  "name": "test2",
+  "template": "react-starter",
+  "port": 80,
+  "needs_database": false
+}
